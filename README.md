@@ -14,6 +14,8 @@
   <img src="docs/images/review.png" alt="Brief review screen with answers grouped by section and uploaded files" width="860" />
 </p>
 
+> **Project status:** complete, with no active development. The whole flow works, from creating a brief to exporting the answers, but no new features are planned for now. Before you use it, know that it does not send reminders to clients, new answers only notify you inside the app (not by email), and it ships with one template. The [roadmap](ROADMAP.md) is a list of ideas, not a schedule.
+
 ## Why
 
 Freelancers and small studios lose hours chasing clients for their logo, opening hours, copy and photos — sent piece by piece over WhatsApp and email, with something always missing once the build has started.
@@ -23,7 +25,7 @@ Briefly replaces that with a **guided questionnaire your client fills in from th
 ## Features
 
 - **Mobile-first questionnaire** — clear steps, progress bar, validation per step and **autosave**: clients can close the tab and continue later from the same link.
-- **Secure file uploads** — logos, photos and PDFs are checked by their real content (not the extension), stripped of metadata, size-limited and stored privately.
+- **Secure file uploads** — logos, photos and PDFs are checked by their real content (not the extension), size-limited and stored privately. JPEG, PNG, WebP and AVIF images are also stripped of metadata.
 - **Private, revocable links** — tokens are random, stored hashed, can expire and can be revoked or regenerated at any time. No account needed for your client.
 - **Organised review** — answers grouped by section, image previews, one-click copy, and export to **Markdown, JSON or ZIP** (answers + every file).
 - **Dashboard with statuses** — draft → waiting for client → received → completed, with in-app notifications when a client submits.

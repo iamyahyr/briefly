@@ -9,6 +9,8 @@
   <img src="docs/images/review.png" alt="Pantalla de revisión del brief con respuestas por sección y archivos" width="860" />
 </p>
 
+> **Estado del proyecto:** completo y sin desarrollo activo. Funciona todo el recorrido, desde crear un brief hasta exportar las respuestas, pero por ahora no hay funciones nuevas previstas. Antes de usarlo, ten en cuenta que no envía recordatorios a los clientes, que las respuestas nuevas solo se avisan dentro de la app (no por email) y que incluye una única plantilla. La [hoja de ruta](ROADMAP.md) es una lista de ideas, no un calendario.
+
 ## Por qué
 
 Los freelancers y pequeños estudios pierden horas persiguiendo a sus clientes por WhatsApp para conseguir el logo, el horario, los textos o las fotos. Llegan por partes, por canales distintos, y siempre falta algo cuando ya estás construyendo la web.
@@ -18,7 +20,7 @@ Briefly lo sustituye por un **cuestionario guiado que tu cliente rellena desde e
 ## Funcionalidades
 
 - **Cuestionario pensado para móvil**: pasos claros, barra de progreso, validación por paso y **guardado automático**. El cliente puede cerrar la pestaña y continuar más tarde desde el mismo enlace.
-- **Subida segura de archivos**: logos, fotos y PDF se verifican por su contenido real (no por la extensión), se limpian de metadatos, tienen límites de tamaño y se guardan en privado.
+- **Subida segura de archivos**: logos, fotos y PDF se verifican por su contenido real (no por la extensión), tienen límites de tamaño y se guardan en privado. Las imágenes JPEG, PNG, WebP y AVIF también se limpian de metadatos.
 - **Enlaces privados y revocables**: tokens aleatorios guardados con hash, con caducidad opcional, que puedes revocar o regenerar cuando quieras. Tu cliente no necesita cuenta.
 - **Revisión ordenada**: respuestas por sección, vista previa de imágenes, copiar con un clic y exportación a **Markdown, JSON o ZIP** (respuestas + todos los archivos).
 - **Panel con estados**: borrador → esperando al cliente → recibido → completado, con notificaciones cuando el cliente envía.
